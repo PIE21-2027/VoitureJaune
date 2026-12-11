@@ -8,7 +8,7 @@
 
 This project has a guide-like documentation: The goal it to teach you from getting a brand new raspi with no operating system up to connecting to it via vscode and performing usefull tests.
 
-## Getting started with a pre-configured voiture
+## Getting started with a pre-configured voiture  
 
 If someone has already setup the raspi and installed the Voiture software (which is usually the case) you will only need the following to get started:
 
